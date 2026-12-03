@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "name": "晨考小葵",
+    "intro": "晨考前想喝杯豆漿",
+    "budget": 40,
+    "wants": [
+      "豆漿"
+    ],
+    "hates": "韭菜鍋貼",
+    "days": [
+      1,
+      3,
+      5
+    ],
+    "count": 8,
+    "lines": {
+      "bought": "喝完這杯就去考場。",
+      "hated_on_menu": "有韭菜，我換一家。",
+      "not_on_menu": "今天沒有豆漿嗎？",
+      "sold_out": "豆漿賣完了，我去考場吧。",
+      "too_expensive": "這杯超過我的早餐預算。"
+    }
+  },
+  {
+    "name": "趕考阿哲",
+    "intro": "兩科之間只剩十分鐘",
+    "budget": 75,
+    "wants": [
+      "韭菜鍋貼"
+    ],
+    "hates": "紅茶",
+    "days": [
+      2,
+      4
+    ],
+    "count": 10,
+    "lines": {
+      "bought": "剛好趕得上下一科。",
+      "hated_on_menu": "有賣紅茶，我去別家。",
+      "not_on_menu": "今天沒賣韭菜鍋貼啊。",
+      "sold_out": "賣完了，只好考完再吃。",
+      "too_expensive": "這個價錢超出我預算。"
+    }
+  },
+  {
+    "name": "共讀小岑",
+    "intro": "考前讀書小組剛散場",
+    "budget": 90,
+    "wants": [
+      "招牌鍋貼",
+      "紅茶"
+    ],
+    "hates": null,
+    "days": [
+      1,
+      2,
+      5
+    ],
+    "count": 9,
+    "lines": {
+      "bought": "吃飽再回去看筆記。",
+      "hated_on_menu": "這品項我不喜歡，先走了。",
+      "not_on_menu": "今天沒有我想點的。",
+      "sold_out": "晚來一步，已經賣完了。",
+      "too_expensive": "超過九十元，我再想想。"
+    }
+  }
+]
